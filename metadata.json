@@ -1,0 +1,7 @@
+{
+  "name": "Nexus Scholar: AI Research Assistant",
+  "description": "An integrated AI-powered suite for researchers to streamline the entire paper writing lifecycle, from ideation and literature review to writing, visualization, and submission packaging. Leverages Gemini for multimodal analysis and generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
